@@ -23,8 +23,11 @@ export default tseslint.config(
     plugins: { comments: commentLint },
     rules: {
       'comments/no-comments': 'error',
-      '@typescript-eslint/no-explicit-any': 'off',
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
     },
+  },
+  {
+    files: ['tests/**/*.ts'],
+    rules: { '@typescript-eslint/no-explicit-any': 'off' },
   },
 )
