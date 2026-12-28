@@ -129,6 +129,9 @@ tags: meetup, schedule
 - `## <question>` starts a new entry.
 - Everything until the next `##` (or a `tags:` line) is the answer.
 - `tags: a, b, c` is optional and improves matching.
+- Words match by their root in Portuguese (`pagar` finds `pagamento`), plus a
+  few English endings. List synonyms and abbreviations in `tags`.
+- Very common words (`qual`, `para`, `the`) are ignored, except in `tags`.
 
 After editing any file in `knowledge/`, run:
 
